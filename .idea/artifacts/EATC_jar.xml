@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="EATC:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/EATC_jar</output-path>
+    <root id="archive" name="EATC.jar">
+      <element id="module-output" name="EATC" />
+    </root>
+  </artifact>
+</component>
