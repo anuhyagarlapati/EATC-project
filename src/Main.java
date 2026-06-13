@@ -10,7 +10,6 @@ public class Main {
     public static void main(String[] args) {
         loadStudents();
         eatc.generateTimetable();
-
         boolean running = true;
         while (running) {
             printMenu();
@@ -21,7 +20,7 @@ public class Main {
                 case "4" -> lessonReport();
                 case "5" -> incomeReport();
                 case "0" -> { System.out.println("\nGoodbye!"); running = false; }
-                default  -> System.out.println("\nInvalid choice. Please enter 0-5.");
+                default  -> System.out.println("\nInvalid choice.Please enter 0-5.");
             }
         }
         sc.close();
